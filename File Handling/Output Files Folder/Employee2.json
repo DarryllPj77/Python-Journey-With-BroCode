@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Employee1",
+        "age": 30,
+        "job": "Cook"
+    },
+    {
+        "name": "Employee2",
+        "age": 25,
+        "job": "Manager"
+    },
+    {
+        "name": "Employee3",
+        "age": 18,
+        "job": "Cashier"
+    },
+    {
+        "name": "Employee4",
+        "age": 25,
+        "job": "Waiter"
+    },
+    {
+        "name": "Employee5",
+        "age": 34,
+        "job": "Guard"
+    }
+]
